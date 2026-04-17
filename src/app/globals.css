@@ -1,0 +1,42 @@
+@import "tailwindcss";
+
+@theme {
+  --color-background: #faf8f5;
+  --color-foreground: #1c1917;
+  --color-paper: #faf8f5;
+  --color-ink: #1c1917;
+  --color-muted: #78716c;
+  --font-serif: var(--font-serif);
+  --font-sans: var(--font-sans);
+}
+
+html, body {
+  background: var(--color-background);
+  color: var(--color-foreground);
+}
+
+body {
+  font-family: var(--font-sans), system-ui, sans-serif;
+  font-weight: 300;
+  line-height: 1.75;
+}
+
+.font-serif {
+  font-family: var(--font-serif), Georgia, serif;
+}
+
+.font-sans {
+  font-family: var(--font-sans), system-ui, sans-serif;
+}
+
+/* Outline title effect for element labels (EAU, FEU, etc.) */
+.outline-title {
+  font-family: var(--font-serif), Georgia, serif;
+  font-weight: 400;
+  color: transparent;
+  -webkit-text-stroke: 1.5px #1c1917;
+  letter-spacing: 0.08em;
+  line-height: 1;
+  word-break: keep-all;
+  white-space: nowrap;
+}
